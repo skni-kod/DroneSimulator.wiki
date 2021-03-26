@@ -2,7 +2,7 @@
 * Opracowanie konceptu gry
 * napisanie GDD
 
-# ETAP II (15.05)
+# ETAP II (15.05.2021)
 * Opracowanie Menu
 * Menu in game (pauza)
 * Fizyka lotu
