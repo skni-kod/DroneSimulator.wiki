@@ -1,4 +1,4 @@
-# ETAP I ()
+# ETAP I (26.03.2021)
 * Opracowanie konceptu gry
 * napisanie GDD
 
